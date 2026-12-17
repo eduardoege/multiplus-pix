@@ -1,0 +1,9 @@
+* text=auto eol=lf
+/.github export-ignore
+/tests export-ignore
+/docs export-ignore
+/phpunit.xml export-ignore
+/phpstan.neon export-ignore
+/pint.json export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
