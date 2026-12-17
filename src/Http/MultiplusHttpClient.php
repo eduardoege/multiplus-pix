@@ -292,14 +292,25 @@ final class MultiplusHttpClient
 
         $anterior = $e->getPrevious();
         if ($anterior instanceof ConnectException) {
-            /** @var array<string,mixed> $ctx */
-            $ctx = $anterior->getHandlerContext();
+            $ctx = $this->contextoDoHandler($anterior);
             if (isset($ctx['errno'])) {
                 return (int) $ctx['errno'];
             }
         }
 
         return null;
+    }
+
+    /** @return array<string,mixed> */
+    private function contextoDoHandler(Throwable $exception): array
+    {
+        // O método existe no Guzzle 7, mas não em todas as versões posteriores.
+        if (! method_exists($exception, 'getHandlerContext')) {
+            return [];
+        }
+        $contexto = $exception->getHandlerContext();
+
+        return is_array($contexto) ? $contexto : [];
     }
 
     private function intervaloComRetryAfter(Response $response): int

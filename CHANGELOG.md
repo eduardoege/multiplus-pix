@@ -4,6 +4,12 @@ Todas as mudanças relevantes deste pacote são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.1.2] — 2026-12-16
+
+### Corrigido
+
+- Detecção de contexto de conexão compatível com as versões do Guzzle utilizadas por Laravel 12 e 13, sem presumir a existência de `getHandlerContext`.
+
 ## [0.1.1] — 2026-12-16
 
 ### Corrigido
