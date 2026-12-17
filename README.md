@@ -8,18 +8,10 @@ O CI verifica Laravel 12 e 13. A compatibilidade com Laravel 11 é legada: sua i
 
 ## Instalação
 
-Publicação inicial: [GitHub — eduardoege/multiplus-pix](https://github.com/eduardoege/multiplus-pix).
-Enquanto o pacote não estiver registrado no Packagist, adicione o repositório VCS:
+Disponível no [Packagist](https://packagist.org/packages/fkrs/multiplus-pix), com código-fonte no [GitHub](https://github.com/eduardoege/multiplus-pix). Não é necessário configurar repositório VCS para instalar pelo Composer.
 
 ```bash
-composer config repositories.multiplus-pix vcs https://github.com/eduardoege/multiplus-pix
 composer require fkrs/multiplus-pix:^0.1
-```
-
-Após registro no Packagist, a instalação direta será:
-
-```bash
-composer require fkrs/multiplus-pix
 php artisan vendor:publish --tag=multiplus-pix-config
 ```
 
