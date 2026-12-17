@@ -291,8 +291,7 @@ final class MultiplusHttpClient
         }
 
         $anterior = $e->getPrevious();
-        if ($anterior instanceof ConnectException
-            && method_exists($anterior, 'getHandlerContext')) {
+        if ($anterior instanceof ConnectException) {
             /** @var array<string,mixed> $ctx */
             $ctx = $anterior->getHandlerContext();
             if (isset($ctx['errno'])) {

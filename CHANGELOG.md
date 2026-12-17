@@ -4,6 +4,13 @@ Todas as mudanças relevantes deste pacote são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.1.1] — 2026-12-16
+
+### Corrigido
+
+- Análise estática com as dependências Laravel 12: removida verificação redundante de método em `ConnectException`.
+- CI concentra a validação em Laravel 12 e 13; instalação de Laravel 11 bloqueada pelas políticas de segurança do Composer, sem desabilitar a auditoria.
+
 ## [0.1.0] — 2026-12-16
 
 ### Adicionado

@@ -4,6 +4,8 @@ Integração PIX com as soluções **QRMultiplus** e **Multiplus Pay** da Multip
 
 Pacote independente, sem regras de negócio dos consumidores. A persistência, a conciliação e a baixa de pagamentos são responsabilidade da aplicação.
 
+O CI verifica Laravel 12 e 13. A compatibilidade com Laravel 11 é legada: sua instalação no CI foi bloqueada pelos avisos de segurança do Composer, e os bloqueios de auditoria não são desativados para instalar essa versão.
+
 ## Instalação
 
 Publicação inicial: [GitHub — eduardoege/multiplus-pix](https://github.com/eduardoege/multiplus-pix).
